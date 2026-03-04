@@ -9,3 +9,149 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+ html { scroll-behavior: smooth; }
+        
+        /* Custom Gradients */
+        .text-gradient {
+            background: linear-gradient(to right, #6366f1, #60a5fa, #22d3ee);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .project-title-gradient {
+            background: linear-gradient(to bottom, #ffffff 40%, #94a3b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Glassmorphism & Cards */
+        .glass-card {
+            background-color: #0f1117;
+            border: 1px solid #1e222d;
+            border-radius: 1.25rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .glass-card:hover {
+            border-color: #4f46e5;
+            box-shadow: 0 20px 40px -15px rgba(79, 70, 229, 0.2);
+        }
+
+        .tech-card {
+            background-color: #0f1117;
+            border: 1px solid #1e222d;
+            transition: all 0.3s ease;
+        }
+
+        .tech-card:hover {
+            border-color: #4f46e5;
+            background-color: #161b22;
+            transform: translateY(-5px);
+        }
+
+        .service-card-glow:hover {
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.1);
+        }
+
+        /* Project Cards */
+        .project-card {
+            background: #0f1117;
+            border: 1px solid #1e222d;
+            border-radius: 1.5rem;
+            transition: transform 0.4s ease, border-color 0.4s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            border-color: #6366f1;
+        }
+
+        .tech-tag {
+            background: rgba(99, 102, 241, 0.1);
+            color: #818cf8;
+            padding: 4px 12px;
+            border-radius: 99px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+
+        /* Buttons & Forms */
+        .btn-gradient {
+            background: linear-gradient(to right, #6366f1, #3b82f6);
+            transition: all 0.3s;
+        }
+
+        .btn-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -10px rgba(99, 102, 241, 0.5);
+        }
+
+        .form-group { position: relative; margin-bottom: 1.5rem; }
+
+        .form-input {
+            background-color: #0d0f14;
+            border: 1px solid #1e222d;
+            border-radius: 0.75rem;
+            padding: 1.25rem 1rem 0.75rem 1rem;
+            width: 100%;
+            color: white;
+            transition: all 0.3s;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: #6366f1;
+            background-color: #11141b;
+        }
+
+        .form-label {
+            position: absolute;
+            left: 1rem;
+            top: 1rem;
+            color: #4b5563;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            pointer-events: none;
+        }
+
+        .form-input:focus ~ .form-label,
+        .form-input:not(:placeholder-shown) ~ .form-label {
+            top: 0.4rem;
+            font-size: 0.7rem;
+            color: #6366f1;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .case-study-link {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: white;
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        .case-study-link:hover { color: #818cf8; }
+
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: #0f1117;
+            border: 1px solid #1e222d;
+            border-radius: 1rem;
+            transition: transform 0.3s;
+        }
+
+        /* Brand Colors for Icons */
+        .si-laravel { color: #FF2D20; }
+        .si-react { color: #61DAFB; }
+        .si-python { color: #3776AB; }
+        .si-javascript { color: #F7DF1E; }
+        .si-mysql { color: #4479A1; }
+        .si-tailwindcss { color: #06B6D4; }
+        .si-aws { color: #FF9900; }
+        .si-docker { color: #2496ED; }
